@@ -16,6 +16,8 @@ ________________________________________<br>
 •	Console cable (RS-232 to Console)<br>
 ________________________________________<br>
 # Network Topology Diagram
+<img width="1918" height="1061" alt="image" src="https://github.com/user-attachments/assets/a70054d7-3cd0-4f97-a25b-8c4fce1d44c6" />
+
 (Insert your Packet Tracer screenshot here showing Router R1 and PC with console connection)
 ________________________________________
 # Procedure
@@ -79,6 +81,10 @@ ________________________________________
 •	To save configuration: copy running-config startup-config, wr, copy startup-config flash<br>
 ________________________________________
 # Output (Attach Screenshots)
+****<img width="1906" height="1198" alt="image" src="https://github.com/user-attachments/assets/f37d22a9-275b-4ad1-907c-9bf1e0bcaa9a" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/a44ce332-9214-4e08-998a-4a4fe4f2d3fc" />
+<img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/3c674638-b637-4807-a938-941e04ee1f93" />
+
 •	Console connection to router<br>
 •	Running configuration before and after<br>
 •	MOTD banner display<br>
